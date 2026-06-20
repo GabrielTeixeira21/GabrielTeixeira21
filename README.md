@@ -1,6 +1,6 @@
 # Hi, I'm Gabriel! 👋
 
-Computer Sciense and Engineering Student @ DEI - University of Coimbra.  
+Computer Science and Engineering Student @ DEI - University of Coimbra.  
 Focused on Software Engineering, Distributed Systems, and End-to-End Data Pipelines.
 
 ---
