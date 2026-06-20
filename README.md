@@ -7,7 +7,7 @@ Focused on Software Engineering, Distributed Systems, and End-to-End Data Pipeli
 
 ### 💻 About Me
 
-* 🎓 **Education:** Currently pursuing my degree in Computer Engineering at the University of Coimbra.
+* 🎓 **Education:** Currently pursuing my degree in Computer Science and Engineering at the University of Coimbra.
 * ⚙️ **Core Focus:** Developing integrated backend services and robust software architectures.
 * 📊 **Systems:** Experience in connecting high-frequency data streaming with analytical frameworks.
 
