@@ -1,21 +1,21 @@
 # Hi, I'm Gabriel! 👋
 
-Computer Science and Engineering Student @ DEI - University of Coimbra.  
-Focused on Software Engineering, Distributed Systems, and End-to-End Data Pipelines.
+Computer Science and Engineering student at DEI, University of Coimbra 🇵🇹  
+I enjoy building backend services and data pipelines, from collecting the data all the way to analysing it.
 
 ---
 
 ### 💻 About Me
 
-* 🎓 **Education:** Currently pursuing my degree in Computer Science and Engineering at the University of Coimbra.
-* ⚙️ **Core Focus:** Developing integrated backend services and robust software architectures.
-* 📊 **Systems:** Experience in connecting high-frequency data streaming with analytical frameworks.
+* 🎓 **Education:** 3rd-year student in Computer Science and Engineering at the University of Coimbra.
+* ⚙️ **Interests:** Backend development, software architecture and data pipelines.
+* 📊 **Data:** Experience connecting streaming sensor data to machine-learning analysis.
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Project
 
-* **[IoT Telemetry & AI System](https://github.com/GabrielTeixeira21/sistema-telemetria-iot-ia)** - A concurrent end-to-end pipeline built with Spring Boot 21, PostgreSQL, and Python (Isolation Forest) for real-time sensor data ingestion and anomaly detection.
+* **[IoT Telemetry & AI Anomaly Detection](https://github.com/GabrielTeixeira21/sistema-telemetria-iot-ia)**: end-to-end pipeline where a Python simulator streams sensor readings to a Java 21 / Spring Boot REST API, the data is stored in PostgreSQL, and a Python module flags anomalies with Isolation Forest (scikit-learn).
 
 ---
 
@@ -30,18 +30,26 @@ Focused on Software Engineering, Distributed Systems, and End-to-End Data Pipeli
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <!-- C++ -->
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <!-- Spring Boot -->
-  <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Boot" />
-  <br />
+  <!-- TypeScript -->
+  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <!-- JavaScript -->
   <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <br />
+  <!-- Spring Boot -->
+  <img src="https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <!-- React -->
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+  <!-- Tailwind CSS -->
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <!-- HTML5 -->
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <!-- CSS3 -->
   <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <br />
   <!-- PostgreSQL -->
   <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <br />
+  <!-- Supabase -->
+  <img src="https://img.shields.io/badge/supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <!-- MATLAB -->
   <img src="https://img.shields.io/badge/matlab-%23ED1C24.svg?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
   <!-- R -->
@@ -54,7 +62,7 @@ Focused on Software Engineering, Distributed Systems, and End-to-End Data Pipeli
 
 ### 🏃‍♂️ Beyond Coding
 
-Outside of computer engineering, I am a high-performance track and field athlete competing for **AAC (Associação Académica de Coimbra)**. Balancing intense sports training with demanding academic projects has developed my discipline, resilience, and strict time management skills.
+Outside of engineering, I am a track and field athlete competing for **AAC (Associação Académica de Coimbra)**. Balancing training with demanding university projects has taught me discipline, resilience and how to manage my time well.
 
 ---
 
