@@ -13,8 +13,9 @@ I enjoy building backend services and data pipelines, from collecting the data a
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 
+* **[Life Manager](https://github.com/GabrielTeixeira21/LifeManagerAPP)** ([live demo](https://lifemanagerapp1.netlify.app)): personal organisation web app for student-athletes, covering training logs, university timetable and grades, health check-ins, finances and daily goals with streaks. Built with React, TypeScript and Supabase.
 * **[IoT Telemetry & AI Anomaly Detection](https://github.com/GabrielTeixeira21/sistema-telemetria-iot-ia)**: end-to-end pipeline where a Python simulator streams sensor readings to a Java 21 / Spring Boot REST API, the data is stored in PostgreSQL, and a Python module flags anomalies with Isolation Forest (scikit-learn).
 
 ---
